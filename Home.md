@@ -3,3 +3,7 @@ Welcome to the Test wiki!
 [yt link reference](https://www.youtube.com/shorts/zcDLznK3A3g?feature=share)
 
 [1917](https://intothetrenches.1917.movie/)
+
+
+sample website 
+[sample test site](https://mygomseo.com/)
