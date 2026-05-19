@@ -17,3 +17,6 @@ roadmap : https://roadmap.sh
 tailwindcss : https://tailgrids.com/docs/components
 
 Supabase UI Block : https://supabase.com/ui
+
+
+200 Project Ideas from Beginner to Advanced with Open Source Contributions : https://dev.to/kishansheth/200-project-ideas-from-beginner-to-advanced-with-open-source-contributions-3g6a
